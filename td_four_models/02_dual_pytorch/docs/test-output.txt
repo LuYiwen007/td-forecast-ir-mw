@@ -1,0 +1,31 @@
+test_fixed_width_best_track (test_data.DataTests.test_fixed_width_best_track) ... ok
+test_future_missing_and_zero_wind (test_data.DataTests.test_future_missing_and_zero_wind) ... ok
+test_loader_and_train_only_statistics (test_data.DataTests.test_loader_and_train_only_statistics) ... ok
+test_multi_system_filename_and_geo (test_data.DataTests.test_multi_system_filename_and_geo) ... ok
+test_out_of_view_is_still_valid_position (test_data.DataTests.test_out_of_view_is_still_valid_position) ... ok
+test_read_only_omitted_td_audit (test_data.DataTests.test_read_only_omitted_td_audit) ... ok
+test_empty_targets_and_missing_nan_labels_remain_finite (test_losses.LossTests.test_empty_targets_and_missing_nan_labels_remain_finite) ... ok
+test_future_heads_receive_gradients_only_at_current_gt_centers (test_losses.LossTests.test_future_heads_receive_gradients_only_at_current_gt_centers) ... ok
+test_grade_validity_can_differ_from_position_validity (test_losses.LossTests.test_grade_validity_can_differ_from_position_validity) ... ok
+test_unknown_grade_can_still_have_valid_future_position (test_losses.LossTests.test_unknown_grade_can_still_have_valid_future_position) ... ok
+test_cbam_placement_and_ablation (test_model.SingleModelTests.test_cbam_placement_and_ablation) ... ok
+test_dense_heads_and_gradients (test_model.SingleModelTests.test_dense_heads_and_gradients) ... ok
+test_export_wrapper_matches_model (test_model.SingleModelTests.test_export_wrapper_matches_model) ... /Users/luyiwen/Documents/Codex/2026-11-01/xian/td_forecast_models/.venv/lib/python3.12/site-packages/torch/jit/_trace.py:1006: FutureWarning: `torch.jit.trace` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/Users/luyiwen/Documents/Codex/2026-11-01/xian/td_forecast_models/.venv/lib/python3.12/site-packages/torch/jit/_trace.py:1145: FutureWarning: `torch.jit.trace_method` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+ok
+test_fully_missing_microwave_is_finite (test_model.SingleModelTests.test_fully_missing_microwave_is_finite) ... ok
+test_independent_project_and_real_concrete_architecture (test_model.SingleModelTests.test_independent_project_and_real_concrete_architecture) ... ok
+test_original_checkpoint_layout_loads_strictly (test_model.SingleModelTests.test_original_checkpoint_layout_loads_strictly) ... ok
+test_other_architecture_and_cli_selection_are_rejected (test_model.SingleModelTests.test_other_architecture_and_cli_selection_are_rejected) ... ok
+test_collision_is_explicit_not_silent_label_overwrite (test_pipeline.PipelineTests.test_collision_is_explicit_not_silent_label_overwrite) ... ok
+test_dense_oracle_keeps_multiple_targets_and_outside_forecast (test_pipeline.PipelineTests.test_dense_oracle_keeps_multiple_targets_and_outside_forecast) ... ok
+test_evaluation_uses_scene_geography (test_pipeline.PipelineTests.test_evaluation_uses_scene_geography) ... ok
+test_same_size_annotation_is_rgb_not_future_ir (test_pipeline.PipelineTests.test_same_size_annotation_is_rgb_not_future_ir) ... ok
+test_seed_boundaries_and_command_parsing (test_pipeline.PipelineTests.test_seed_boundaries_and_command_parsing) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 1.506s
+
+OK

@@ -1,0 +1,664 @@
+{
+  "sample_id": "NWP1602_LUPIT_0_2016072218_13_24.6_151.5",
+  "forecast_hours": 24,
+  "image_background": "current IR, not predicted future IR",
+  "model_metadata": {
+    "architecture": "early",
+    "seed": 1010,
+    "grade_names": [
+      "TD",
+      "TS",
+      "STS",
+      "TY",
+      "ET"
+    ],
+    "forecast_hours": 24,
+    "smoke": true,
+    "training_steps": 2,
+    "training_samples_available": 380,
+    "training_samples_selected": 4,
+    "validation_samples": 0,
+    "image_size": 64,
+    "geo": {
+      "lon_min": 109.0,
+      "lon_max": 179.0,
+      "lat_min": -15.0,
+      "lat_max": 55.0
+    },
+    "white_threshold": 255,
+    "normalization": null,
+    "current_frame_index": 0,
+    "history_hours": 12,
+    "input_channel_semantics": "7 IR history + 8 pseudo-color RGB MW products",
+    "output_semantics": "current TD centers; per-current-target T+24h position and JMA grade/state",
+    "future_image_synthesis": false,
+    "device": "cpu",
+    "torch_version": "2.8.0",
+    "parameter_count": 98276,
+    "training_future_grade_counts_selected": {
+      "TD": 0,
+      "TS": 4,
+      "STS": 0,
+      "TY": 0,
+      "ET": 0
+    },
+    "unsupported_future_grades": [
+      "TD",
+      "STS",
+      "TY",
+      "ET"
+    ],
+    "training_unique_samples_seen": 4,
+    "training_future_grade_counts_seen": {
+      "TD": 0,
+      "TS": 4,
+      "STS": 0,
+      "TY": 0,
+      "ET": 0
+    },
+    "epochs_completed": 1,
+    "has_validation": false
+  },
+  "objects": [
+    {
+      "current_xy_norm": [
+        0.7285191379487514,
+        0.017767425626516342
+      ],
+      "future_xy_norm": [
+        -2.601494614034891,
+        3.1029846630990505
+      ],
+      "current_lonlat": [
+        159.9963396564126,
+        53.756280206143856
+      ],
+      "future_lonlat": [
+        -73.10462298244238,
+        -162.20892641693354
+      ],
+      "current_td_score": 0.9999986886978149,
+      "future_grade": "ET",
+      "future_grade_index": 4,
+      "future_grade_probabilities": {
+        "TD": 0.0002774941094685346,
+        "TS": 5.3186922741588205e-06,
+        "STS": 0.0010066218674182892,
+        "TY": 0.20306095480918884,
+        "ET": 0.795649528503418
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.86461366340518,
+        0.6088503897190094
+      ],
+      "future_xy_norm": [
+        -9.242785323411226,
+        5.072451502084732
+      ],
+      "current_lonlat": [
+        169.5229564383626,
+        12.380472719669342
+      ],
+      "future_lonlat": [
+        -537.9949726387858,
+        -300.07160514593124
+      ],
+      "current_td_score": 0.999980092048645,
+      "future_grade": "TY",
+      "future_grade_index": 3,
+      "future_grade_probabilities": {
+        "TD": 6.301926623564214e-05,
+        "TS": 4.7405497753061354e-05,
+        "STS": 0.002194594591856003,
+        "TY": 0.9960523843765259,
+        "ET": 0.001642507966607809
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.581342950463295,
+        0.052724774926900864
+      ],
+      "future_xy_norm": [
+        -10.857105001807213,
+        0.827653344720602
+      ],
+      "current_lonlat": [
+        149.69400653243065,
+        51.30926575511694
+      ],
+      "future_lonlat": [
+        -650.9973501265049,
+        -2.9357341304421425
+      ],
+      "current_td_score": 0.9999585151672363,
+      "future_grade": "TY",
+      "future_grade_index": 3,
+      "future_grade_probabilities": {
+        "TD": 0.00024258712073788047,
+        "TS": 0.00048317626351490617,
+        "STS": 0.046705231070518494,
+        "TY": 0.6259123086929321,
+        "ET": 0.326656699180603
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.12496157735586166,
+        0.9366614632308483
+      ],
+      "future_xy_norm": [
+        -8.490146912634373,
+        3.698843937367201
+      ],
+      "current_lonlat": [
+        117.74731041491032,
+        -10.566302426159382
+      ],
+      "future_lonlat": [
+        -485.3102838844061,
+        -203.91907561570406
+      ],
+      "current_td_score": 0.9997797608375549,
+      "future_grade": "TY",
+      "future_grade_index": 3,
+      "future_grade_probabilities": {
+        "TD": 0.003052457934245467,
+        "TS": 0.0004771210078615695,
+        "STS": 0.09135113656520844,
+        "TY": 0.8734515905380249,
+        "ET": 0.031667694449424744
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.12479157373309135,
+        0.562489278614521
+      ],
+      "future_xy_norm": [
+        -7.30432229116559,
+        3.9140176847577095
+      ],
+      "current_lonlat": [
+        117.7354101613164,
+        15.625750496983528
+      ],
+      "future_lonlat": [
+        -402.3025603815913,
+        -218.98123793303967
+      ],
+      "current_td_score": 0.9997562766075134,
+      "future_grade": "TY",
+      "future_grade_index": 3,
+      "future_grade_probabilities": {
+        "TD": 0.00018221810751128942,
+        "TS": 0.0005237509030848742,
+        "STS": 0.2829025387763977,
+        "TY": 0.7146115899085999,
+        "ET": 0.0017799458000808954
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.6874999925494194,
+        0.24999817460775375
+      ],
+      "future_xy_norm": [
+        -10.033132560551167,
+        4.6584425792098045
+      ],
+      "current_lonlat": [
+        157.12499947845936,
+        37.50012777745724
+      ],
+      "future_lonlat": [
+        -593.3192792385817,
+        -271.0909805446863
+      ],
+      "current_td_score": 0.9997474551200867,
+      "future_grade": "TY",
+      "future_grade_index": 3,
+      "future_grade_probabilities": {
+        "TD": 0.0031203797552734613,
+        "TS": 1.259043528989423e-05,
+        "STS": 0.02292914129793644,
+        "TY": 0.9287258982658386,
+        "ET": 0.0452120304107666
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.7499967738986015,
+        0.6248905509710312
+      ],
+      "future_xy_norm": [
+        -14.328280813992023,
+        6.89679978787899
+      ],
+      "current_lonlat": [
+        161.4997741729021,
+        11.257661432027817
+      ],
+      "future_lonlat": [
+        -893.9796569794416,
+        -427.7759851515293
+      ],
+      "current_td_score": 0.9996941089630127,
+      "future_grade": "STS",
+      "future_grade_index": 2,
+      "future_grade_probabilities": {
+        "TD": 0.013975798152387142,
+        "TS": 0.00036855548387393355,
+        "STS": 0.4984302520751953,
+        "TY": 0.4351396858692169,
+        "ET": 0.05208578333258629
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.1874999850988388,
+        0.6874992847442627
+      ],
+      "future_xy_norm": [
+        -7.7455334812402725,
+        4.742081880569458
+      ],
+      "current_lonlat": [
+        122.12499895691872,
+        6.875050067901611
+      ],
+      "future_lonlat": [
+        -433.1873436868191,
+        -276.94573163986206
+      ],
+      "current_td_score": 0.9993902444839478,
+      "future_grade": "TY",
+      "future_grade_index": 3,
+      "future_grade_probabilities": {
+        "TD": 0.010133618488907814,
+        "TS": 0.0009710393496789038,
+        "STS": 0.32518070936203003,
+        "TY": 0.6097949743270874,
+        "ET": 0.053919654339551926
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.49999433010816574,
+        0.1872647888958454
+      ],
+      "future_xy_norm": [
+        -11.911930985748768,
+        6.316659320145845
+      ],
+      "current_lonlat": [
+        143.9996031075716,
+        41.89146477729082
+      ],
+      "future_lonlat": [
+        -724.8351690024137,
+        -387.1661524102092
+      ],
+      "current_td_score": 0.999365508556366,
+      "future_grade": "TY",
+      "future_grade_index": 3,
+      "future_grade_probabilities": {
+        "TD": 0.004716099705547094,
+        "TS": 0.00019839583546854556,
+        "STS": 0.41785717010498047,
+        "TY": 0.560070276260376,
+        "ET": 0.017158053815364838
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.24432766437530518,
+        0.058194778859615326
+      ],
+      "future_xy_norm": [
+        -7.202656626701355,
+        0.4823679253458977
+      ],
+      "current_lonlat": [
+        126.10293650627136,
+        50.92636547982693
+      ],
+      "future_lonlat": [
+        -395.18596386909485,
+        21.234245225787163
+      ],
+      "current_td_score": 0.9992208480834961,
+      "future_grade": "STS",
+      "future_grade_index": 2,
+      "future_grade_probabilities": {
+        "TD": 0.000784571107942611,
+        "TS": 0.00025147839915007353,
+        "STS": 0.9485931992530823,
+        "TY": 0.023286370560526848,
+        "ET": 0.027084413915872574
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.4374997839331627,
+        0.43749256432056427
+      ],
+      "future_xy_norm": [
+        -13.787755228579044,
+        6.7555143386125565
+      ],
+      "current_lonlat": [
+        139.6249848753214,
+        24.3755204975605
+      ],
+      "future_lonlat": [
+        -856.1428660005331,
+        -417.88600370287895
+      ],
+      "current_td_score": 0.9991939663887024,
+      "future_grade": "STS",
+      "future_grade_index": 2,
+      "future_grade_probabilities": {
+        "TD": 0.007946171797811985,
+        "TS": 5.2631323342211545e-05,
+        "STS": 0.7313306331634521,
+        "TY": 0.22967076301574707,
+        "ET": 0.030999764800071716
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.625,
+        0.43749992549419403
+      ],
+      "future_xy_norm": [
+        -9.261435508728027,
+        3.6402618139982224
+      ],
+      "current_lonlat": [
+        152.75,
+        24.375005215406418
+      ],
+      "future_lonlat": [
+        -539.3004856109619,
+        -199.81832697987556
+      ],
+      "current_td_score": 0.9983317255973816,
+      "future_grade": "TY",
+      "future_grade_index": 3,
+      "future_grade_probabilities": {
+        "TD": 0.008457783609628677,
+        "TS": 5.645571218337864e-05,
+        "STS": 0.35449469089508057,
+        "TY": 0.6186407804489136,
+        "ET": 0.01835027150809765
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.812496542930603,
+        0.4999987408518791
+      ],
+      "future_xy_norm": [
+        -12.461920380592346,
+        5.912024669349194
+      ],
+      "current_lonlat": [
+        165.8747580051422,
+        20.00008814036846
+      ],
+      "future_lonlat": [
+        -763.3344266414642,
+        -358.84172685444355
+      ],
+      "current_td_score": 0.9970968961715698,
+      "future_grade": "TY",
+      "future_grade_index": 3,
+      "future_grade_probabilities": {
+        "TD": 0.0043713487684726715,
+        "TS": 0.00029538365197367966,
+        "STS": 0.1240440234541893,
+        "TY": 0.8267846703529358,
+        "ET": 0.04450453817844391
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.17314499244093895,
+        0.3074318692088127
+      ],
+      "future_xy_norm": [
+        -9.549230877310038,
+        4.9041673466563225
+      ],
+      "current_lonlat": [
+        121.12014947086573,
+        33.47976915538311
+      ],
+      "future_lonlat": [
+        -559.4461614117026,
+        -288.2917142659426
+      ],
+      "current_td_score": 0.9957765936851501,
+      "future_grade": "TY",
+      "future_grade_index": 3,
+      "future_grade_probabilities": {
+        "TD": 0.007712885737419128,
+        "TS": 0.0002939660625997931,
+        "STS": 0.28675711154937744,
+        "TY": 0.6545229554176331,
+        "ET": 0.05071306601166725
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.8125,
+        0.3124999925494194
+      ],
+      "future_xy_norm": [
+        0.1320398449897766,
+        7.791763298213482
+      ],
+      "current_lonlat": [
+        165.875,
+        33.12500052154064
+      ],
+      "future_lonlat": [
+        118.24278914928436,
+        -490.42343087494373
+      ],
+      "current_td_score": 0.9944873452186584,
+      "future_grade": "STS",
+      "future_grade_index": 2,
+      "future_grade_probabilities": {
+        "TD": 0.002904975088313222,
+        "TS": 1.0731191650847904e-05,
+        "STS": 0.9614449143409729,
+        "TY": 0.029607878997921944,
+        "ET": 0.006031413096934557
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.12495701760053635,
+        0.43748220428824425
+      ],
+      "future_xy_norm": [
+        -9.935098715126514,
+        3.214670743793249
+      ],
+      "current_lonlat": [
+        117.74699123203754,
+        24.376245699822903
+      ],
+      "future_lonlat": [
+        -586.456910058856,
+        -170.02695206552744
+      ],
+      "current_td_score": 0.9877404570579529,
+      "future_grade": "TY",
+      "future_grade_index": 3,
+      "future_grade_probabilities": {
+        "TD": 0.003931790590286255,
+        "TS": 0.002320358296856284,
+        "STS": 0.214177206158638,
+        "TY": 0.727135181427002,
+        "ET": 0.05243545025587082
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.6874943599104881,
+        0.8124877475202084
+      ],
+      "future_xy_norm": [
+        -12.376908220350742,
+        8.5740868113935
+      ],
+      "current_lonlat": [
+        157.12460519373417,
+        -1.8741423264145851
+      ],
+      "future_lonlat": [
+        -757.383575424552,
+        -545.186076797545
+      ],
+      "current_td_score": 0.9846801161766052,
+      "future_grade": "TY",
+      "future_grade_index": 3,
+      "future_grade_probabilities": {
+        "TD": 0.0049469852820038795,
+        "TS": 8.945299487095326e-05,
+        "STS": 0.3079829514026642,
+        "TY": 0.6314167976379395,
+        "ET": 0.05556377395987511
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.3120993748307228,
+        0.1998310275375843
+      ],
+      "future_xy_norm": [
+        -10.609038434922695,
+        1.9311174340546131
+      ],
+      "current_lonlat": [
+        130.8469562381506,
+        41.0118280723691
+      ],
+      "future_lonlat": [
+        -633.6326904445887,
+        -80.17822038382292
+      ],
+      "current_td_score": 0.9720152020454407,
+      "future_grade": "TY",
+      "future_grade_index": 3,
+      "future_grade_probabilities": {
+        "TD": 0.00224037142470479,
+        "TS": 0.00018288848514202982,
+        "STS": 0.05621282011270523,
+        "TY": 0.9112228155136108,
+        "ET": 0.03014102391898632
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.9374998658895493,
+        0.8749524131417274
+      ],
+      "future_xy_norm": [
+        -3.8422094732522964,
+        4.463032104074955
+      ],
+      "current_lonlat": [
+        174.62499061226845,
+        -6.246668919920921
+      ],
+      "future_lonlat": [
+        -159.95466312766075,
+        -257.41224728524685
+      ],
+      "current_td_score": 0.9444171786308289,
+      "future_grade": "TY",
+      "future_grade_index": 3,
+      "future_grade_probabilities": {
+        "TD": 0.02012694999575615,
+        "TS": 5.276340743876062e-05,
+        "STS": 0.4334094822406769,
+        "TY": 0.47342440485954285,
+        "ET": 0.0729864239692688
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.9380715193110518,
+        0.18757897034811322
+      ],
+      "future_xy_norm": [
+        3.307191163476091,
+        7.907901102458709
+      ],
+      "current_lonlat": [
+        174.66500635177363,
+        41.869472075632075
+      ],
+      "future_lonlat": [
+        340.50338144332636,
+        -498.5530771721096
+      ],
+      "current_td_score": 0.6000982522964478,
+      "future_grade": "ET",
+      "future_grade_index": 4,
+      "future_grade_probabilities": {
+        "TD": 0.088174007833004,
+        "TS": 0.28957682847976685,
+        "STS": 0.2336645871400833,
+        "TY": 0.09126865863800049,
+        "ET": 0.29731592535972595
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    }
+  ]
+}

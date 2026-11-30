@@ -1,0 +1,23 @@
+{
+  "architecture": "early",
+  "seed": 1010,
+  "training_steps": 2,
+  "unique_training_samples_seen": 4,
+  "image_size_for_training": 64,
+  "width": 8,
+  "batch_size": 2,
+  "png_size": [
+    640,
+    640
+  ],
+  "png_mode": "RGB",
+  "checkpoint": "runs/verification_smoke/last.pt",
+  "png": "runs/verification_smoke/predictions/NWP1602_LUPIT_0_2016072218_13_24.6_151.5.png",
+  "prediction_json": "runs/verification_smoke/predictions/NWP1602_LUPIT_0_2016072218_13_24.6_151.5.json",
+  "tests": 22,
+  "model_code_import_is_local": true,
+  "validation_pair_samples_resident": 42,
+  "standalone_environment_verified_using_explicit_external_interpreter_only": true,
+  "evaluation_script_verified_on_val_scenes": 1,
+  "evaluation_metrics": "runs/verification_evaluation/metrics.json"
+}

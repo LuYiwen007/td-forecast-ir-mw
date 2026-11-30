@@ -1,0 +1,10 @@
+{
+  "folder_copied_to": "/private/tmp/td standalone relocation 01",
+  "called_from": "/",
+  "path_contains_spaces": true,
+  "fresh_real_data_two_step_training": true,
+  "checkpoint_reloaded": true,
+  "png_generated": true,
+  "interpreter_provided_explicitly": true,
+  "model_source_from_copied_folder": true
+}

@@ -1,0 +1,85 @@
+{
+  "command": "train",
+  "train_manifest": "/Users/luyiwen/Library/Mobile Documents/com~apple~CloudDocs/大三上/随机信号分析/Project/td_four_models/02_dual_pytorch/manifests/train.jsonl",
+  "val_manifest": null,
+  "output": "/Users/luyiwen/Library/Mobile Documents/com~apple~CloudDocs/大三上/随机信号分析/Project/td_four_models/02_dual_pytorch/runs/smoke",
+  "seed": 1010,
+  "image_size": 64,
+  "width": 8,
+  "batch_size": 2,
+  "epochs": 1,
+  "lr": 0.001,
+  "device": "cpu",
+  "normalization": null,
+  "white_threshold": 255,
+  "no_cbam": false,
+  "smoke": true,
+  "resident_only": true,
+  "max_steps": 2,
+  "max_samples": 4,
+  "architecture": "dual",
+  "model": {
+    "architecture": "dual",
+    "num_grades": 5,
+    "image_size": 64,
+    "width": 8,
+    "use_cbam": true
+  },
+  "metadata": {
+    "architecture": "dual",
+    "seed": 1010,
+    "grade_names": [
+      "TD",
+      "TS",
+      "STS",
+      "TY",
+      "ET"
+    ],
+    "forecast_hours": 24,
+    "smoke": true,
+    "training_steps": 2,
+    "training_samples_available": 380,
+    "training_samples_selected": 4,
+    "validation_samples": 0,
+    "image_size": 64,
+    "geo": {
+      "lon_min": 109.0,
+      "lon_max": 179.0,
+      "lat_min": -15.0,
+      "lat_max": 55.0
+    },
+    "white_threshold": 255,
+    "normalization": null,
+    "current_frame_index": 0,
+    "history_hours": 12,
+    "input_channel_semantics": "7 IR history + 8 pseudo-color RGB MW products",
+    "output_semantics": "current TD centers; per-current-target T+24h position and JMA grade/state",
+    "future_image_synthesis": false,
+    "device": "cpu",
+    "torch_version": "2.8.0",
+    "parameter_count": 95656,
+    "training_future_grade_counts_selected": {
+      "TD": 0,
+      "TS": 4,
+      "STS": 0,
+      "TY": 0,
+      "ET": 0
+    },
+    "unsupported_future_grades": [
+      "TD",
+      "STS",
+      "TY",
+      "ET"
+    ],
+    "training_unique_samples_seen": 4,
+    "training_future_grade_counts_seen": {
+      "TD": 0,
+      "TS": 4,
+      "STS": 0,
+      "TY": 0,
+      "ET": 0
+    },
+    "epochs_completed": 1,
+    "has_validation": false
+  }
+}

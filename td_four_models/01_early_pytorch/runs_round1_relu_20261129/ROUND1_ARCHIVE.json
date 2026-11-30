@@ -1,0 +1,15 @@
+{
+  "variant": "round1_relu",
+  "archived_on": "2026-11-29",
+  "original_runs_directory": "/Users/luyiwen/Library/Mobile Documents/com~apple~CloudDocs/大三上/随机信号分析/Project/td_four_models/01_early_pytorch/runs",
+  "source_snapshot": "source_snapshot",
+  "source_sha256_before_change": {
+    "tdforecast/model_common.py": "561b0df3d9cb18c0c40cae7ed0c8b0fad7d008850b146b7795e96ae5ada8c0b1",
+    "tdforecast/models.py": "208588e8bad4031e5b62e9b70cc4e50f8cd3c2544c9e4d71cd202a08a6a7e1e8",
+    "tdforecast/engine.py": "39024a96f2110d4f7699240c1356d8e0d1824bcaf3187adbcf2c98efd2767816",
+    "tdforecast/model_early.py": "7c490f6af8ac036288a620f4e57893c51a7dda7731e367cacc23daf00801d437"
+  },
+  "legacy_checkpoint_activation": "relu",
+  "new_variant": "round2_delta_leakyrelu_a0.1_only",
+  "new_run": "runs/round2_leaky_seed1010"
+}

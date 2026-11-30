@@ -1,0 +1,46 @@
+{
+  "01_early_pytorch": {
+    "only_own_model_source": true,
+    "training_and_predict_scripts": true,
+    "two_step_checkpoint": "01_early_pytorch/runs/verification_smoke/last.pt",
+    "reloaded_prediction_png": "01_early_pytorch/runs/verification_smoke/predictions/NWP1602_LUPIT_0_2016072218_13_24.6_151.5.png",
+    "png_shape": [
+      640,
+      640
+    ],
+    "mode": "RGB"
+  },
+  "02_dual_pytorch": {
+    "only_own_model_source": true,
+    "training_and_predict_scripts": true,
+    "two_step_checkpoint": "02_dual_pytorch/runs/verification_smoke/last.pt",
+    "reloaded_prediction_png": "02_dual_pytorch/runs/verification_smoke/predictions/NWP1602_LUPIT_0_2016072218_13_24.6_151.5.png",
+    "png_shape": [
+      640,
+      640
+    ],
+    "mode": "RGB"
+  },
+  "03_early_mlx_swift": {
+    "only_own_model_source": true,
+    "training_and_predict_scripts": true,
+    "two_step_checkpoint": "03_early_mlx_swift/runs/verification_smoke/last.json",
+    "reloaded_prediction_png": "03_early_mlx_swift/runs/verification_smoke/prediction/forecast.png",
+    "png_shape": [
+      640,
+      640
+    ],
+    "mode": "RGB"
+  },
+  "04_dual_mlx_swift": {
+    "only_own_model_source": true,
+    "training_and_predict_scripts": true,
+    "two_step_checkpoint": "04_dual_mlx_swift/runs/verification_smoke/last.json",
+    "reloaded_prediction_png": "04_dual_mlx_swift/runs/verification_smoke/prediction/forecast.png",
+    "png_shape": [
+      640,
+      640
+    ],
+    "mode": "RGB"
+  }
+}

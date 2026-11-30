@@ -1,0 +1,394 @@
+{
+  "sample_id": "NWP1602_LUPIT_0_2016072218_13_24.6_151.5",
+  "forecast_hours": 24,
+  "image_background": "current IR, not predicted future IR",
+  "model_metadata": {
+    "architecture": "dual",
+    "seed": 1010,
+    "grade_names": [
+      "TD",
+      "TS",
+      "STS",
+      "TY",
+      "ET"
+    ],
+    "forecast_hours": 24,
+    "smoke": true,
+    "training_steps": 2,
+    "training_samples_available": 380,
+    "training_samples_selected": 4,
+    "validation_samples": 0,
+    "image_size": 64,
+    "geo": {
+      "lon_min": 109.0,
+      "lon_max": 179.0,
+      "lat_min": -15.0,
+      "lat_max": 55.0
+    },
+    "white_threshold": 255,
+    "normalization": null,
+    "current_frame_index": 0,
+    "history_hours": 12,
+    "input_channel_semantics": "7 IR history + 8 pseudo-color RGB MW products",
+    "output_semantics": "current TD centers; per-current-target T+24h position and JMA grade/state",
+    "future_image_synthesis": false,
+    "device": "cpu",
+    "torch_version": "2.8.0",
+    "parameter_count": 95656,
+    "training_future_grade_counts_selected": {
+      "TD": 0,
+      "TS": 4,
+      "STS": 0,
+      "TY": 0,
+      "ET": 0
+    },
+    "unsupported_future_grades": [
+      "TD",
+      "STS",
+      "TY",
+      "ET"
+    ],
+    "training_unique_samples_seen": 4,
+    "training_future_grade_counts_seen": {
+      "TD": 0,
+      "TS": 4,
+      "STS": 0,
+      "TY": 0,
+      "ET": 0
+    },
+    "epochs_completed": 1,
+    "has_validation": false
+  },
+  "objects": [
+    {
+      "current_xy_norm": [
+        0.013401546515524387,
+        0.24114691838622093
+      ],
+      "future_xy_norm": [
+        0.6401920700445771,
+        -1.9259942807257175
+      ],
+      "current_lonlat": [
+        109.93810825608671,
+        38.119715712964535
+      ],
+      "future_lonlat": [
+        153.8134449031204,
+        189.81959965080023
+      ],
+      "current_td_score": 0.7016686201095581,
+      "future_grade": "ET",
+      "future_grade_index": 4,
+      "future_grade_probabilities": {
+        "TD": 0.026029108092188835,
+        "TS": 0.10266289860010147,
+        "STS": 0.16798703372478485,
+        "TY": 0.15073388814926147,
+        "ET": 0.55258709192276
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.015549334697425365,
+        0.11419050022959709
+      ],
+      "future_xy_norm": [
+        0.3727027205750346,
+        -3.1706825084984303
+      ],
+      "current_lonlat": [
+        110.08845342881978,
+        47.006664983928204
+      ],
+      "future_lonlat": [
+        135.08919044025242,
+        276.9477755948901
+      ],
+      "current_td_score": 0.6904421448707581,
+      "future_grade": "ET",
+      "future_grade_index": 4,
+      "future_grade_probabilities": {
+        "TD": 0.06825404614210129,
+        "TS": 0.1089600995182991,
+        "STS": 0.13835541903972626,
+        "TY": 0.14120841026306152,
+        "ET": 0.5432220101356506
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.9029378350824118,
+        0.7472165189683437
+      ],
+      "future_xy_norm": [
+        1.5433773454278708,
+        -1.8656312860548496
+      ],
+      "current_lonlat": [
+        172.20564845576882,
+        2.6948436722159386
+      ],
+      "future_lonlat": [
+        217.03641417995095,
+        185.59419002383947
+      ],
+      "current_td_score": 0.6121796369552612,
+      "future_grade": "TD",
+      "future_grade_index": 0,
+      "future_grade_probabilities": {
+        "TD": 0.3216032385826111,
+        "TS": 0.20817390084266663,
+        "STS": 0.014047261327505112,
+        "TY": 0.21912650763988495,
+        "ET": 0.23704910278320312
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.3859949829056859,
+        0.8050847388803959
+      ],
+      "future_xy_norm": [
+        0.6107870759442449,
+        -2.32852765545249
+      ],
+      "current_lonlat": [
+        136.019648803398,
+        -1.3559317216277122
+      ],
+      "future_lonlat": [
+        151.75509531609714,
+        217.9969358816743
+      ],
+      "current_td_score": 0.4657100439071655,
+      "future_grade": "TD",
+      "future_grade_index": 0,
+      "future_grade_probabilities": {
+        "TD": 0.6092095375061035,
+        "TS": 0.09752064198255539,
+        "STS": 0.01796543039381504,
+        "TY": 0.16664843261241913,
+        "ET": 0.10865596681833267
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.016278153285384178,
+        0.7293746657669544
+      ],
+      "future_xy_norm": [
+        1.2712782677263021,
+        -2.6958424858748913
+      ],
+      "current_lonlat": [
+        110.13947072997689,
+        3.9437733963131905
+      ],
+      "future_lonlat": [
+        197.98947874084115,
+        243.7089740112424
+      ],
+      "current_td_score": 0.4361743628978729,
+      "future_grade": "ET",
+      "future_grade_index": 4,
+      "future_grade_probabilities": {
+        "TD": 0.15400594472885132,
+        "TS": 0.10521163791418076,
+        "STS": 0.14753834903240204,
+        "TY": 0.1962316930294037,
+        "ET": 0.3970123827457428
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.1400659028440714,
+        0.5428304858505726
+      ],
+      "future_xy_norm": [
+        0.543105298653245,
+        -1.6067979149520397
+      ],
+      "current_lonlat": [
+        118.804613199085,
+        17.00186599045992
+      ],
+      "future_lonlat": [
+        147.01737090572715,
+        167.47585404664278
+      ],
+      "current_td_score": 0.39576971530914307,
+      "future_grade": "ET",
+      "future_grade_index": 4,
+      "future_grade_probabilities": {
+        "TD": 0.2103070765733719,
+        "TS": 0.1663818508386612,
+        "STS": 0.04030309617519379,
+        "TY": 0.17577829957008362,
+        "ET": 0.4072297215461731
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.013073486275970936,
+        0.862609151750803
+      ],
+      "future_xy_norm": [
+        1.3627338828518987,
+        -2.1074025593698025
+      ],
+      "current_lonlat": [
+        109.91514403931797,
+        -5.38264062255621
+      ],
+      "future_lonlat": [
+        204.3913717996329,
+        202.51817915588617
+      ],
+      "current_td_score": 0.37423673272132874,
+      "future_grade": "ET",
+      "future_grade_index": 4,
+      "future_grade_probabilities": {
+        "TD": 0.12397049367427826,
+        "TS": 0.10880886018276215,
+        "STS": 0.10934814065694809,
+        "TY": 0.1871172934770584,
+        "ET": 0.4707552492618561
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.45188237726688385,
+        0.6835030801594257
+      ],
+      "future_xy_norm": [
+        1.128532126545906,
+        -1.3773875944316387
+      ],
+      "current_lonlat": [
+        140.63176640868187,
+        7.1547843888401985
+      ],
+      "future_lonlat": [
+        187.99724885821342,
+        151.4171316102147
+      ],
+      "current_td_score": 0.3587407171726227,
+      "future_grade": "TD",
+      "future_grade_index": 0,
+      "future_grade_probabilities": {
+        "TD": 0.46348604559898376,
+        "TS": 0.10756966471672058,
+        "STS": 0.027606502175331116,
+        "TY": 0.1688053458929062,
+        "ET": 0.23253248631954193
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.08123591169714928,
+        0.36346425116062164
+      ],
+      "future_xy_norm": [
+        0.22268029674887657,
+        -2.1173616498708725
+      ],
+      "current_lonlat": [
+        114.68651381880045,
+        29.557502418756485
+      ],
+      "future_lonlat": [
+        124.58762077242136,
+        203.21531549096107
+      ],
+      "current_td_score": 0.34419795870780945,
+      "future_grade": "ET",
+      "future_grade_index": 4,
+      "future_grade_probabilities": {
+        "TD": 0.08270620554685593,
+        "TS": 0.18388420343399048,
+        "STS": 0.031592682003974915,
+        "TY": 0.12169954180717468,
+        "ET": 0.580117404460907
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.895835330709815,
+        0.4862963445484638
+      ],
+      "future_xy_norm": [
+        1.6742746140807867,
+        -1.854481529444456
+      ],
+      "current_lonlat": [
+        171.70847314968705,
+        20.959255881607533
+      ],
+      "future_lonlat": [
+        226.19922298565507,
+        184.81370706111193
+      ],
+      "current_td_score": 0.33833786845207214,
+      "future_grade": "ET",
+      "future_grade_index": 4,
+      "future_grade_probabilities": {
+        "TD": 0.1846609115600586,
+        "TS": 0.2513309121131897,
+        "STS": 0.021308226510882378,
+        "TY": 0.15234264731407166,
+        "ET": 0.39035722613334656
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    },
+    {
+      "current_xy_norm": [
+        0.8916861526668072,
+        0.6160184517502785
+      ],
+      "future_xy_norm": [
+        1.7448279969394207,
+        -1.5839436873793602
+      ],
+      "current_lonlat": [
+        171.4180306866765,
+        11.878708377480507
+      ],
+      "future_lonlat": [
+        231.13795978575945,
+        165.8760581165552
+      ],
+      "current_td_score": 0.3228241503238678,
+      "future_grade": "ET",
+      "future_grade_index": 4,
+      "future_grade_probabilities": {
+        "TD": 0.22578714787960052,
+        "TS": 0.20983687043190002,
+        "STS": 0.0159186739474535,
+        "TY": 0.20008070766925812,
+        "ET": 0.3483765721321106
+      },
+      "future_outside_view": true,
+      "future_grade_supported_by_training": false
+    }
+  ]
+}

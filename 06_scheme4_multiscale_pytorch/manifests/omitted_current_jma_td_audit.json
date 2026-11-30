@@ -1,0 +1,1350 @@
+{
+  "semantics": "Read-only audit; omitted JMA grade-2 systems are NOT added to course targets",
+  "task_scope": "course-listed development-phase TD detection and forecasting",
+  "scenes": [
+    {
+      "sample_id": "NWP1613_MALOU_0_2016090512_13_24.8_124.8",
+      "split": "train",
+      "timestamp": "2016090512",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "1612",
+          "name": "NAMTHEUN",
+          "current_xy_norm": [
+            0.332857142857143,
+            0.27285714285714285
+          ],
+          "longitude": 132.3,
+          "latitude": 35.9,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 5
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP1618_CHABA_4_2016092812_13_14.5_145.5",
+      "split": "train",
+      "timestamp": "2016092812",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "1617",
+          "name": "MEGI",
+          "current_xy_norm": [
+            0.11000000000000004,
+            0.4228571428571429
+          ],
+          "longitude": 116.7,
+          "latitude": 25.4,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 5
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP1618_CHABA_4_2016092818_13_14.4_144.4",
+      "split": "train",
+      "timestamp": "2016092818",
+      "paired_available": true,
+      "omitted": [
+        {
+          "track_id": "1617",
+          "name": "MEGI",
+          "current_xy_norm": [
+            0.10857142857142849,
+            0.42
+          ],
+          "longitude": 116.6,
+          "latitude": 25.6,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 5
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP1618_CHABA_4_2016092900_13_14.3_143.4",
+      "split": "train",
+      "timestamp": "2016092900",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "1617",
+          "name": "MEGI",
+          "current_xy_norm": [
+            0.10714285714285714,
+            0.41571428571428576
+          ],
+          "longitude": 116.5,
+          "latitude": 25.9,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 5
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP1710_HAITANG_0_2017072712_13_19.2_117.8",
+      "split": "train",
+      "timestamp": "2017072712",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "1706",
+          "name": "KULAP",
+          "current_xy_norm": [
+            0.5642857142857143,
+            0.41571428571428576
+          ],
+          "longitude": 148.5,
+          "latitude": 25.9,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP1710_HAITANG_0_2017072718_13_19.4_117.2",
+      "split": "train",
+      "timestamp": "2017072718",
+      "paired_available": true,
+      "omitted": [
+        {
+          "track_id": "1706",
+          "name": "KULAP",
+          "current_xy_norm": [
+            0.5714285714285714,
+            0.41
+          ],
+          "longitude": 149.0,
+          "latitude": 26.3,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP1710_HAITANG_0_2017072800_13_19.3_116.6",
+      "split": "train",
+      "timestamp": "2017072800",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "1706",
+          "name": "KULAP",
+          "current_xy_norm": [
+            0.5742857142857142,
+            0.3985714285714286
+          ],
+          "longitude": 149.2,
+          "latitude": 27.1,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP1711_NALGAE_0_2017073106_13_26.3_158.3",
+      "split": "train",
+      "timestamp": "2017073106",
+      "paired_available": true,
+      "omitted": [
+        {
+          "track_id": "1710",
+          "name": "HAITANG",
+          "current_xy_norm": [
+            0.12285714285714278,
+            0.39714285714285713
+          ],
+          "longitude": 117.6,
+          "latitude": 27.2,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP1711_NALGAE_0_2017073112_13_26.5_159.5",
+      "split": "train",
+      "timestamp": "2017073112",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "1710",
+          "name": "HAITANG",
+          "current_xy_norm": [
+            0.11571428571428563,
+            0.38285714285714284
+          ],
+          "longitude": 117.1,
+          "latitude": 28.2,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP1711_NALGAE_0_2017073118_13_26.5_160.8",
+      "split": "train",
+      "timestamp": "2017073118",
+      "paired_available": true,
+      "omitted": [
+        {
+          "track_id": "1710",
+          "name": "HAITANG",
+          "current_xy_norm": [
+            0.10857142857142849,
+            0.3685714285714286
+          ],
+          "longitude": 116.6,
+          "latitude": 29.2,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP1711_NALGAE_0_2017080100_13_26.4_162.3",
+      "split": "train",
+      "timestamp": "2017080100",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "1710",
+          "name": "HAITANG",
+          "current_xy_norm": [
+            0.10428571428571425,
+            0.36
+          ],
+          "longitude": 116.3,
+          "latitude": 29.8,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP1717_GUCHOL_0_2017090400_13_16.1_128.1",
+      "split": "train",
+      "timestamp": "2017090400",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "1716",
+          "name": "MAWAR",
+          "current_xy_norm": [
+            0.07999999999999992,
+            0.45
+          ],
+          "longitude": 114.6,
+          "latitude": 23.5,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 4
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP1717_GUCHOL_0_2017090406_13_16.4_127.4",
+      "split": "train",
+      "timestamp": "2017090406",
+      "paired_available": true,
+      "omitted": [
+        {
+          "track_id": "1716",
+          "name": "MAWAR",
+          "current_xy_norm": [
+            0.06000000000000004,
+            0.45
+          ],
+          "longitude": 113.2,
+          "latitude": 23.5,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 4
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP1811_WUKONG_0_2018072212_13_23.7_159.5",
+      "split": "train",
+      "timestamp": "2018072212",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "1809",
+          "name": "SON-TINH",
+          "current_xy_norm": [
+            0.0,
+            0.5128571428571428
+          ],
+          "longitude": 109.0,
+          "latitude": 19.1,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP1811_WUKONG_0_2018072218_13_24.5_159.2",
+      "split": "train",
+      "timestamp": "2018072218",
+      "paired_available": true,
+      "omitted": [
+        {
+          "track_id": "1809",
+          "name": "SON-TINH",
+          "current_xy_norm": [
+            0.007142857142857143,
+            0.5071428571428571
+          ],
+          "longitude": 109.5,
+          "latitude": 19.5,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP1811_WUKONG_0_2018072300_13_25.3_159.8",
+      "split": "train",
+      "timestamp": "2018072300",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "1809",
+          "name": "SON-TINH",
+          "current_xy_norm": [
+            0.012857142857142938,
+            0.5014285714285714
+          ],
+          "longitude": 109.9,
+          "latitude": 19.9,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP1811_WUKONG_0_2018072306_13_26.3_159.6",
+      "split": "train",
+      "timestamp": "2018072306",
+      "paired_available": true,
+      "omitted": [
+        {
+          "track_id": "1809",
+          "name": "SON-TINH",
+          "current_xy_norm": [
+            0.02000000000000008,
+            0.49428571428571433
+          ],
+          "longitude": 110.4,
+          "latitude": 20.4,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP1819_SOULIK_2_2018081506_13_11.7_144.7",
+      "split": "train",
+      "timestamp": "2018081506",
+      "paired_available": true,
+      "omitted": [
+        {
+          "track_id": "1815",
+          "name": "LEEPI",
+          "current_xy_norm": [
+            0.29142857142857154,
+            0.28714285714285714
+          ],
+          "longitude": 129.4,
+          "latitude": 34.9,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 4
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP1819_SOULIK_2_2018081512_13_12.8_144.1",
+      "split": "train",
+      "timestamp": "2018081512",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "1815",
+          "name": "LEEPI",
+          "current_xy_norm": [
+            0.29000000000000015,
+            0.2757142857142857
+          ],
+          "longitude": 129.3,
+          "latitude": 35.7,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 4
+        },
+        {
+          "track_id": "1817",
+          "name": "HECTOR",
+          "current_xy_norm": [
+            0.8414285714285715,
+            0.3585714285714286
+          ],
+          "longitude": 167.9,
+          "latitude": 29.9,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 7
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP1819_SOULIK_2_2018081518_13_14.1_143.5",
+      "split": "train",
+      "timestamp": "2018081518",
+      "paired_available": true,
+      "omitted": [
+        {
+          "track_id": "1817",
+          "name": "HECTOR",
+          "current_xy_norm": [
+            0.83,
+            0.34714285714285714
+          ],
+          "longitude": 167.1,
+          "latitude": 30.7,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 7
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP1829_USAGI_0_2018111800_13_6.6_135.5",
+      "split": "train",
+      "timestamp": "2018111800",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "1827",
+          "name": "TORAJI",
+          "current_xy_norm": [
+            0.007142857142857143,
+            0.62
+          ],
+          "longitude": 109.5,
+          "latitude": 11.6,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP1912_PODUL_0_2019082518_13_12.5_133.6",
+      "split": "train",
+      "timestamp": "2019082518",
+      "paired_available": true,
+      "omitted": [
+        {
+          "track_id": "1911",
+          "name": "BAILU",
+          "current_xy_norm": [
+            0.05714285714285714,
+            0.43142857142857144
+          ],
+          "longitude": 113.0,
+          "latitude": 24.8,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 4
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP1912_PODUL_0_2019082600_13_12.8_132.2",
+      "split": "train",
+      "timestamp": "2019082600",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "1911",
+          "name": "BAILU",
+          "current_xy_norm": [
+            0.044285714285714206,
+            0.42428571428571427
+          ],
+          "longitude": 112.1,
+          "latitude": 25.3,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 4
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP1912_PODUL_0_2019082606_13_13.1_130.8",
+      "split": "train",
+      "timestamp": "2019082606",
+      "paired_available": true,
+      "omitted": [
+        {
+          "track_id": "1911",
+          "name": "BAILU",
+          "current_xy_norm": [
+            0.02999999999999992,
+            0.4185714285714286
+          ],
+          "longitude": 111.1,
+          "latitude": 25.7,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 4
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP1925_FENGSHEN_2_2019111100_13_13.5_168.2_NWP1926_KALMAEGI_1_2019111100_13_13.4_134.5",
+      "split": "train",
+      "timestamp": "2019111100",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "1924",
+          "name": "NAKRI",
+          "current_xy_norm": [
+            0.0,
+            0.6
+          ],
+          "longitude": 109.0,
+          "latitude": 13.0,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 5
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2004_HAGUPIT_1_2020073100_13_16.2_130.8",
+      "split": "train",
+      "timestamp": "2020073100",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "2003",
+          "name": "SINLAKU",
+          "current_xy_norm": [
+            0.07142857142857142,
+            0.5485714285714286
+          ],
+          "longitude": 114.0,
+          "latitude": 16.6,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": false,
+          "previous_max_jma_grade": null
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2004_HAGUPIT_1_2020073106_13_17.2_130.2",
+      "split": "train",
+      "timestamp": "2020073106",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "2003",
+          "name": "SINLAKU",
+          "current_xy_norm": [
+            0.05857142857142849,
+            0.5428571428571428
+          ],
+          "longitude": 113.1,
+          "latitude": 17.0,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": false,
+          "previous_max_jma_grade": 2
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2004_HAGUPIT_1_2020073112_13_17.7_129.7",
+      "split": "train",
+      "timestamp": "2020073112",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "2003",
+          "name": "SINLAKU",
+          "current_xy_norm": [
+            0.03999999999999996,
+            0.5357142857142857
+          ],
+          "longitude": 111.8,
+          "latitude": 17.5,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": false,
+          "previous_max_jma_grade": 2
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2004_HAGUPIT_1_2020073118_13_18.9_129.4",
+      "split": "train",
+      "timestamp": "2020073118",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "2003",
+          "name": "SINLAKU",
+          "current_xy_norm": [
+            0.02999999999999992,
+            0.5328571428571428
+          ],
+          "longitude": 111.1,
+          "latitude": 17.7,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": false,
+          "previous_max_jma_grade": 2
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2016_NANGKA_0_2020101118_13_17.2_118.0",
+      "split": "train",
+      "timestamp": "2020101118",
+      "paired_available": true,
+      "omitted": [
+        {
+          "track_id": "2014",
+          "name": "CHAN-HOM",
+          "current_xy_norm": [
+            0.47428571428571414,
+            0.3457142857142857
+          ],
+          "longitude": 142.2,
+          "latitude": 30.8,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 5
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2016_NANGKA_0_2020101200_13_17.6_117.2",
+      "split": "train",
+      "timestamp": "2020101200",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "2014",
+          "name": "CHAN-HOM",
+          "current_xy_norm": [
+            0.47571428571428587,
+            0.35285714285714287
+          ],
+          "longitude": 142.3,
+          "latitude": 30.3,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 5
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2021_ETAU_0_2020110706_13_12.2_125.9",
+      "split": "train",
+      "timestamp": "2020110706",
+      "paired_available": true,
+      "omitted": [
+        {
+          "track_id": "2020",
+          "name": "ATSANI",
+          "current_xy_norm": [
+            0.14571428571428577,
+            0.4614285714285714
+          ],
+          "longitude": 119.2,
+          "latitude": 22.7,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 4
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2313_YUN-YEUNG_0_2023090406_13_20.0_129.4",
+      "split": "train",
+      "timestamp": "2023090406",
+      "paired_available": true,
+      "omitted": [
+        {
+          "track_id": "2312",
+          "name": "KIROGI",
+          "current_xy_norm": [
+            0.3814285714285713,
+            0.3314285714285714
+          ],
+          "longitude": 135.7,
+          "latitude": 31.8,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2313_YUN-YEUNG_0_2023090412_13_20.5_130.3",
+      "split": "train",
+      "timestamp": "2023090412",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "2312",
+          "name": "KIROGI",
+          "current_xy_norm": [
+            0.36428571428571427,
+            0.33428571428571424
+          ],
+          "longitude": 134.5,
+          "latitude": 31.6,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2313_YUN-YEUNG_0_2023090418_13_20.9_130.7",
+      "split": "train",
+      "timestamp": "2023090418",
+      "paired_available": true,
+      "omitted": [
+        {
+          "track_id": "2312",
+          "name": "KIROGI",
+          "current_xy_norm": [
+            0.3471428571428573,
+            0.3357142857142857
+          ],
+          "longitude": 133.3,
+          "latitude": 31.5,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2313_YUN-YEUNG_0_2023090500_13_21.3_131.0",
+      "split": "train",
+      "timestamp": "2023090500",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "2311",
+          "name": "HAIKUI",
+          "current_xy_norm": [
+            0.11142857142857139,
+            0.45142857142857146
+          ],
+          "longitude": 116.8,
+          "latitude": 23.4,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 5
+        },
+        {
+          "track_id": "2312",
+          "name": "KIROGI",
+          "current_xy_norm": [
+            0.3257142857142859,
+            0.3414285714285714
+          ],
+          "longitude": 131.8,
+          "latitude": 31.1,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2313_YUN-YEUNG_0_2023090506_13_21.9_131.5",
+      "split": "train",
+      "timestamp": "2023090506",
+      "paired_available": true,
+      "omitted": [
+        {
+          "track_id": "2311",
+          "name": "HAIKUI",
+          "current_xy_norm": [
+            0.10714285714285714,
+            0.45
+          ],
+          "longitude": 116.5,
+          "latitude": 23.5,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 5
+        },
+        {
+          "track_id": "2312",
+          "name": "KIROGI",
+          "current_xy_norm": [
+            0.32857142857142857,
+            0.34285714285714286
+          ],
+          "longitude": 132.0,
+          "latitude": 31.0,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2407_AMPIL_2_2024081206_13_22.7_136.1_NWP2408_WUKONG_0_2024081206_13_25.4_148.6",
+      "split": "val",
+      "timestamp": "2024081206",
+      "paired_available": true,
+      "omitted": [
+        {
+          "track_id": "2405",
+          "name": "MARIA",
+          "current_xy_norm": [
+            0.45,
+            0.21571428571428575
+          ],
+          "longitude": 140.5,
+          "latitude": 39.9,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 4
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2408_WUKONG_0_2024081212_13_25.9_149.4",
+      "split": "val",
+      "timestamp": "2024081212",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "2405",
+          "name": "MARIA",
+          "current_xy_norm": [
+            0.44000000000000017,
+            0.2085714285714286
+          ],
+          "longitude": 139.8,
+          "latitude": 40.4,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 4
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2408_WUKONG_0_2024081218_13_26.2_149.8",
+      "split": "val",
+      "timestamp": "2024081218",
+      "paired_available": true,
+      "omitted": [
+        {
+          "track_id": "2405",
+          "name": "MARIA",
+          "current_xy_norm": [
+            0.4342857142857144,
+            0.19857142857142854
+          ],
+          "longitude": 139.4,
+          "latitude": 41.1,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 4
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2412_LEEPI_0_2024090112_13_22.2_147.1",
+      "split": "val",
+      "timestamp": "2024090112",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "2410",
+          "name": "SHANSHAN",
+          "current_xy_norm": [
+            0.3900000000000002,
+            0.28428571428571425
+          ],
+          "longitude": 136.3,
+          "latitude": 35.1,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 5
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2415_SOULIK_0_2024091700_13_17.7_119.8",
+      "split": "val",
+      "timestamp": "2024091700",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "2413",
+          "name": "BEBINCA",
+          "current_xy_norm": [
+            0.11714285714285719,
+            0.3228571428571429
+          ],
+          "longitude": 117.2,
+          "latitude": 32.4,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 5
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2415_SOULIK_0_2024091706_13_17.2_119.6",
+      "split": "val",
+      "timestamp": "2024091706",
+      "paired_available": true,
+      "omitted": [
+        {
+          "track_id": "2413",
+          "name": "BEBINCA",
+          "current_xy_norm": [
+            0.1057142857142858,
+            0.3157142857142857
+          ],
+          "longitude": 116.4,
+          "latitude": 32.9,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 5
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2415_SOULIK_0_2024091712_13_17.3_118.6",
+      "split": "val",
+      "timestamp": "2024091712",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "2413",
+          "name": "BEBINCA",
+          "current_xy_norm": [
+            0.10142857142857135,
+            0.31285714285714283
+          ],
+          "longitude": 116.1,
+          "latitude": 33.1,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 5
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2415_SOULIK_0_2024091718_13_17.4_117.7",
+      "split": "val",
+      "timestamp": "2024091718",
+      "paired_available": true,
+      "omitted": [
+        {
+          "track_id": "2413",
+          "name": "BEBINCA",
+          "current_xy_norm": [
+            0.09428571428571421,
+            0.31000000000000005
+          ],
+          "longitude": 115.6,
+          "latitude": 33.3,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 5
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2415_SOULIK_0_2024091800_13_17.5_115.5",
+      "split": "val",
+      "timestamp": "2024091800",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "2413",
+          "name": "BEBINCA",
+          "current_xy_norm": [
+            0.08999999999999996,
+            0.30714285714285716
+          ],
+          "longitude": 115.3,
+          "latitude": 33.5,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 5
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2415_SOULIK_0_2024091806_13_17.3_113.4",
+      "split": "val",
+      "timestamp": "2024091806",
+      "paired_available": true,
+      "omitted": [
+        {
+          "track_id": "2413",
+          "name": "BEBINCA",
+          "current_xy_norm": [
+            0.08714285714285706,
+            0.3028571428571429
+          ],
+          "longitude": 115.1,
+          "latitude": 33.8,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 5
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2417_JEBI_1_2024092606_13_16.0_147.5",
+      "split": "val",
+      "timestamp": "2024092606",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "2416",
+          "name": "CIMARON",
+          "current_xy_norm": [
+            0.32857142857142857,
+            0.38571428571428573
+          ],
+          "longitude": 132.0,
+          "latitude": 28.0,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2417_JEBI_1_2024092612_13_16.4_147.0_NWP2418_KRATHON_3_2024092612_13_21.7_127.5",
+      "split": "val",
+      "timestamp": "2024092612",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "2416",
+          "name": "CIMARON",
+          "current_xy_norm": [
+            0.32714285714285724,
+            0.3842857142857143
+          ],
+          "longitude": 131.9,
+          "latitude": 28.1,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2417_JEBI_1_2024092618_13_16.8_146.6_NWP2418_KRATHON_3_2024092618_13_21.3_127.0",
+      "split": "val",
+      "timestamp": "2024092618",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "2416",
+          "name": "CIMARON",
+          "current_xy_norm": [
+            0.33142857142857124,
+            0.37857142857142856
+          ],
+          "longitude": 132.2,
+          "latitude": 28.5,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2418_KRATHON_3_2024092700_13_20.7_126.6",
+      "split": "val",
+      "timestamp": "2024092700",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "2416",
+          "name": "CIMARON",
+          "current_xy_norm": [
+            0.33142857142857124,
+            0.3771428571428571
+          ],
+          "longitude": 132.2,
+          "latitude": 28.6,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2418_KRATHON_3_2024092706_13_20.0_126.3",
+      "split": "val",
+      "timestamp": "2024092706",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "2416",
+          "name": "CIMARON",
+          "current_xy_norm": [
+            0.3385714285714284,
+            0.3742857142857143
+          ],
+          "longitude": 132.7,
+          "latitude": 28.8,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2418_KRATHON_3_2024092712_13_19.4_126.0",
+      "split": "val",
+      "timestamp": "2024092712",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "2416",
+          "name": "CIMARON",
+          "current_xy_norm": [
+            0.34857142857142864,
+            0.36428571428571427
+          ],
+          "longitude": 133.4,
+          "latitude": 29.5,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2513_KAJIKI_1_2025082112_13_15.3_124.7",
+      "split": "test",
+      "timestamp": "2025082112",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "2512",
+          "name": "LINGLING",
+          "current_xy_norm": [
+            0.3114285714285716,
+            0.33428571428571424
+          ],
+          "longitude": 130.8,
+          "latitude": 31.6,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2513_KAJIKI_1_2025082118_13_15.6_123.3",
+      "split": "test",
+      "timestamp": "2025082118",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "2512",
+          "name": "LINGLING",
+          "current_xy_norm": [
+            0.32000000000000006,
+            0.3314285714285714
+          ],
+          "longitude": 131.4,
+          "latitude": 31.8,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2513_KAJIKI_1_2025082200_13_16.0_122.5",
+      "split": "test",
+      "timestamp": "2025082200",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "2512",
+          "name": "LINGLING",
+          "current_xy_norm": [
+            0.32857142857142857,
+            0.3257142857142857
+          ],
+          "longitude": 132.0,
+          "latitude": 32.2,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2513_KAJIKI_1_2025082212_13_17.6_119.4",
+      "split": "test",
+      "timestamp": "2025082212",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "2512",
+          "name": "LINGLING",
+          "current_xy_norm": [
+            0.3442857142857142,
+            0.32
+          ],
+          "longitude": 133.1,
+          "latitude": 32.6,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2518_RAGASA_3_2025091700_13_13.7_136.9",
+      "split": "test",
+      "timestamp": "2025091700",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "2517",
+          "name": "MITAG",
+          "current_xy_norm": [
+            0.1771428571428572,
+            0.5485714285714286
+          ],
+          "longitude": 121.4,
+          "latitude": 16.6,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2518_RAGASA_3_2025091706_13_14.5_136.3",
+      "split": "test",
+      "timestamp": "2025091706",
+      "paired_available": true,
+      "omitted": [
+        {
+          "track_id": "2517",
+          "name": "MITAG",
+          "current_xy_norm": [
+            0.17142857142857143,
+            0.5342857142857143
+          ],
+          "longitude": 121.0,
+          "latitude": 17.6,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2518_RAGASA_3_2025091712_13_14.6_135.4_NWP2519_NEOGURI_3_2025091712_13_22.8_166.2",
+      "split": "test",
+      "timestamp": "2025091712",
+      "paired_available": false,
+      "omitted": [
+        {
+          "track_id": "2517",
+          "name": "MITAG",
+          "current_xy_norm": [
+            0.16571428571428562,
+            0.5214285714285715
+          ],
+          "longitude": 120.6,
+          "latitude": 18.5,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    },
+    {
+      "sample_id": "NWP2518_RAGASA_3_2025091718_13_14.6_134.6_NWP2519_NEOGURI_3_2025091718_13_22.7_165.6",
+      "split": "test",
+      "timestamp": "2025091718",
+      "paired_available": true,
+      "omitted": [
+        {
+          "track_id": "2517",
+          "name": "MITAG",
+          "current_xy_norm": [
+            0.15285714285714289,
+            0.51
+          ],
+          "longitude": 119.7,
+          "latitude": 19.3,
+          "jma_grade": 2,
+          "previously_grade_3_to_5": true,
+          "previous_max_jma_grade": 3
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "all_ir_scenes": {
+      "scenes": 61,
+      "targets": 64,
+      "post_intensification_targets": 60,
+      "train_scenes": 37,
+      "train_targets": 40,
+      "val_scenes": 16,
+      "val_targets": 16,
+      "test_scenes": 8,
+      "test_targets": 8
+    },
+    "paired_retained_scenes": {
+      "scenes": 23,
+      "targets": 24,
+      "post_intensification_targets": 24,
+      "train_scenes": 16,
+      "train_targets": 17,
+      "val_scenes": 5,
+      "val_targets": 5,
+      "test_scenes": 2,
+      "test_targets": 2
+    }
+  }
+}

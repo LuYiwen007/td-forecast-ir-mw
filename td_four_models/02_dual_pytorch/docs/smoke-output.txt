@@ -1,0 +1,4 @@
+{"epoch": 1, "step": 2, "train_loss": 128.9332160949707, "elapsed_seconds": 0.8110309169860557}
+runs/verification_smoke/last.pt
+runs/verification_smoke/predictions/NWP1602_LUPIT_0_2016072218_13_24.6_151.5.png
+两步训练与预测闭环完成：runs/verification_smoke

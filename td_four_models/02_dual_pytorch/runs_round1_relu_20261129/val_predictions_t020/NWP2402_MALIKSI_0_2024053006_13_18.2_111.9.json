@@ -1,0 +1,92 @@
+{
+  "sample_id": "NWP2402_MALIKSI_0_2024053006_13_18.2_111.9",
+  "forecast_hours": 24,
+  "image_background": "current IR, not predicted future IR",
+  "model_metadata": {
+    "architecture": "dual",
+    "seed": 1010,
+    "grade_names": [
+      "TD",
+      "TS",
+      "STS",
+      "TY",
+      "ET"
+    ],
+    "forecast_hours": 24,
+    "smoke": false,
+    "training_steps": 1520,
+    "training_samples_available": 380,
+    "training_samples_selected": 380,
+    "validation_samples": 42,
+    "image_size": 640,
+    "geo": {
+      "lon_min": 109.0,
+      "lon_max": 179.0,
+      "lat_min": -15.0,
+      "lat_max": 55.0
+    },
+    "white_threshold": 255,
+    "normalization": null,
+    "current_frame_index": 0,
+    "history_hours": 12,
+    "input_channel_semantics": "7 IR history + 8 pseudo-color RGB MW products",
+    "output_semantics": "current TD centers; per-current-target T+24h position and JMA grade/state",
+    "future_image_synthesis": false,
+    "device": "mps",
+    "torch_version": "2.8.0",
+    "parameter_count": 1494364,
+    "training_future_grade_counts_selected": {
+      "TD": 161,
+      "TS": 221,
+      "STS": 20,
+      "TY": 0,
+      "ET": 0
+    },
+    "unsupported_future_grades": [
+      "TY",
+      "ET"
+    ],
+    "training_unique_samples_seen": 380,
+    "training_future_grade_counts_seen": {
+      "TD": 161,
+      "TS": 221,
+      "STS": 20,
+      "TY": 0,
+      "ET": 0
+    },
+    "epochs_completed": 8,
+    "has_validation": true
+  },
+  "objects": [
+    {
+      "current_xy_norm": [
+        0.06466421857476234,
+        0.5349195752292871
+      ],
+      "future_xy_norm": [
+        0.024848036468029022,
+        0.5129311610013246
+      ],
+      "current_lonlat": [
+        113.52649530023336,
+        17.5556297339499
+      ],
+      "future_lonlat": [
+        110.73936255276203,
+        19.094818729907274
+      ],
+      "current_td_score": 0.2220011204481125,
+      "future_grade": "TS",
+      "future_grade_index": 1,
+      "future_grade_probabilities": {
+        "TD": 0.22033055126667023,
+        "TS": 0.7746946811676025,
+        "STS": 0.004973882809281349,
+        "TY": 7.840327498342958e-07,
+        "ET": 1.567317866602025e-07
+      },
+      "future_outside_view": false,
+      "future_grade_supported_by_training": true
+    }
+  ]
+}

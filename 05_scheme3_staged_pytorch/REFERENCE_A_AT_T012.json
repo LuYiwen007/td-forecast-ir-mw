@@ -1,0 +1,19 @@
+{
+  "description": "Original round3 A_joint last checkpoint, full validation diagnostic at threshold 0.12, no new training.",
+  "checkpoint": "runs/round3_A_full_seed1010/A_joint/last.pt",
+  "validation_scenes": 42,
+  "teacher_position_mae_km": 335.1087594439495,
+  "teacher_grade_accuracy": 0.6136363636363636,
+  "detection": {
+    "threshold": 0.12,
+    "matched": 31,
+    "false_positives": 210,
+    "ground_truth": 44,
+    "precision": 0.12863070539419086,
+    "recall": 0.7045454545454546,
+    "f1": 0.21754385964912282,
+    "matched_position_mae_km": 324.502854517487,
+    "matched_grade_accuracy": 0.6451612903225806
+  },
+  "official_AP": false
+}

@@ -1,0 +1,120 @@
+{
+  "data_root": "/Users/luyiwen/Library/Mobile Documents/com~apple~CloudDocs/大三上/随机信号分析/Project/data",
+  "history_hours": 12,
+  "paired_only": true,
+  "geo": {
+    "lon_min": 109.0,
+    "lon_max": 179.0,
+    "lat_min": -15.0,
+    "lat_max": 55.0
+  },
+  "grade_names": [
+    "TD",
+    "TS",
+    "STS",
+    "TY",
+    "ET"
+  ],
+  "grade_codes": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "current_frame_index": 0,
+  "mw_product_ids": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    16,
+    18
+  ],
+  "mw_mask_semantics": "heuristic: RGB pure-white pixels are invalid",
+  "splits": {
+    "train": {
+      "ir_total": 862,
+      "samples": 380,
+      "targets_current_td": 402,
+      "future_position_valid": 402,
+      "future_out_of_view": 3,
+      "future_grade_valid": 402,
+      "cloud_placeholder_samples": 0,
+      "skipped_unpaired": 482,
+      "future_grade_counts": {
+        "TS": 221,
+        "TD": 161,
+        "STS": 20
+      },
+      "unique_current_td_tracks": 136
+    },
+    "val": {
+      "ir_total": 98,
+      "samples": 42,
+      "targets_current_td": 44,
+      "future_position_valid": 44,
+      "future_out_of_view": 1,
+      "future_grade_valid": 44,
+      "cloud_placeholder_samples": 0,
+      "skipped_unpaired": 56,
+      "future_grade_counts": {
+        "TD": 19,
+        "STS": 1,
+        "TS": 24
+      },
+      "unique_current_td_tracks": 16
+    },
+    "test": {
+      "ir_total": 121,
+      "skipped_unpaired": 66,
+      "samples": 55,
+      "targets_current_td": 56,
+      "future_position_valid": 56,
+      "future_out_of_view": 0,
+      "future_grade_valid": 56,
+      "cloud_placeholder_samples": 0,
+      "future_grade_counts": {
+        "TS": 34,
+        "TD": 19,
+        "STS": 3
+      },
+      "unique_current_td_tracks": 20
+    }
+  },
+  "warnings": [
+    "White-fill MW masks are a configurable heuristic, not official quality flags.",
+    "Future grade labels come from JMA grade codes; missing/zero wind is not physical zero wind.",
+    "A missing future record is masked, never automatically assigned a dissipation class.",
+    "The supplied frame order was checked on one resident sample: index 0 is current. Folder 6h/12h/18h describes requested history; exact source frame timestamps are unavailable in the NPY.",
+    "Default targets follow course-listed development-phase TDs. Some other JMA grade-2 systems in the scene are omitted, especially post-intensification weakening systems. This is not a complete all-grade-2 detection label set; see omitted_current_jma_td_audit.json."
+  ],
+  "current_td_track_ids_across_splits": {},
+  "omitted_current_jma_td_counts": {
+    "all_ir_scenes": {
+      "scenes": 61,
+      "targets": 64,
+      "post_intensification_targets": 60,
+      "train_scenes": 37,
+      "train_targets": 40,
+      "val_scenes": 16,
+      "val_targets": 16,
+      "test_scenes": 8,
+      "test_targets": 8
+    },
+    "paired_retained_scenes": {
+      "scenes": 23,
+      "targets": 24,
+      "post_intensification_targets": 24,
+      "train_scenes": 16,
+      "train_targets": 17,
+      "val_scenes": 5,
+      "val_targets": 5,
+      "test_scenes": 2,
+      "test_targets": 2
+    }
+  },
+  "task_scope": "course-listed development-phase TD detection and forecasting"
+}

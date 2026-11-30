@@ -1,0 +1,61 @@
+{
+  "sample_id": "NWP2401_EWINIAR_1_2024052406_13_9.4_127.5",
+  "forecast_hours": 24,
+  "image_background": "current IR, not predicted future IR",
+  "model_metadata": {
+    "architecture": "dual",
+    "seed": 1010,
+    "grade_names": [
+      "TD",
+      "TS",
+      "STS",
+      "TY",
+      "ET"
+    ],
+    "forecast_hours": 24,
+    "smoke": false,
+    "training_steps": 1520,
+    "training_samples_available": 380,
+    "training_samples_selected": 380,
+    "validation_samples": 42,
+    "image_size": 640,
+    "geo": {
+      "lon_min": 109.0,
+      "lon_max": 179.0,
+      "lat_min": -15.0,
+      "lat_max": 55.0
+    },
+    "white_threshold": 255,
+    "normalization": null,
+    "current_frame_index": 0,
+    "history_hours": 12,
+    "input_channel_semantics": "7 IR history + 8 pseudo-color RGB MW products",
+    "output_semantics": "current TD centers; per-current-target T+24h position and JMA grade/state",
+    "future_image_synthesis": false,
+    "device": "mps",
+    "torch_version": "2.8.0",
+    "parameter_count": 1494364,
+    "training_future_grade_counts_selected": {
+      "TD": 161,
+      "TS": 221,
+      "STS": 20,
+      "TY": 0,
+      "ET": 0
+    },
+    "unsupported_future_grades": [
+      "TY",
+      "ET"
+    ],
+    "training_unique_samples_seen": 380,
+    "training_future_grade_counts_seen": {
+      "TD": 161,
+      "TS": 221,
+      "STS": 20,
+      "TY": 0,
+      "ET": 0
+    },
+    "epochs_completed": 8,
+    "has_validation": true
+  },
+  "objects": []
+}

@@ -1,0 +1,16 @@
+{
+  "mlx-swift": {
+    "version": "0.33.0",
+    "commit": "7ede4fd6d05f63305c1c0ebf4f8c1909a637c574"
+  },
+  "swift-numerics": {
+    "version": "1.1.1",
+    "commit": "0c0290ff6b24942dadb83a929ffaaa1481df04a2"
+  },
+  "mlx": {
+    "commit": "36969c094354086e15d2a327a9c50feb20b9cf11"
+  },
+  "mlx-c": {
+    "commit": "a26f2d584a14ec619ae8db9a09be03becd47598a"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "scenes": 42,
+  "loss": 4.432483298437936,
+  "current_td_ground_truth": 44,
+  "current_td_matched_3deg": 0,
+  "current_td_false_positives": 1,
+  "current_td_recall_3deg": 0.0,
+  "current_td_precision_3deg": 0.0,
+  "future_position_mae_km_given_gt_center": 283.7267569557876,
+  "future_grade_accuracy_given_gt_center": 0.5681818181818182,
+  "future_position_mae_km_on_matched_detections": null,
+  "future_grade_accuracy_on_matched_detections": null,
+  "matched_future_position_count": 0,
+  "matched_future_grade_count": 0,
+  "persistence_position_mae_km_given_gt_center": 459.6216440405485,
+  "stay_td_grade_accuracy_given_gt_center": 0.4318181818181818,
+  "threshold": 0.3,
+  "note": "Center diagnostics only; official AP/AR requires the course evaluation protocol.",
+  "checkpoint": "runs/train_seed1010/best.pt",
+  "smoke": false
+}

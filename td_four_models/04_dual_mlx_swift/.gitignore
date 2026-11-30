@@ -1,0 +1,8 @@
+.venv/
+apple/.build/
+__pycache__/
+*.pyc
+manifests/
+prepared/
+runs/
+.DS_Store

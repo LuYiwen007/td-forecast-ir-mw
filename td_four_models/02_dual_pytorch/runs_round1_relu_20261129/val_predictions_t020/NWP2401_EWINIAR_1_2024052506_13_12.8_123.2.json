@@ -1,0 +1,122 @@
+{
+  "sample_id": "NWP2401_EWINIAR_1_2024052506_13_12.8_123.2",
+  "forecast_hours": 24,
+  "image_background": "current IR, not predicted future IR",
+  "model_metadata": {
+    "architecture": "dual",
+    "seed": 1010,
+    "grade_names": [
+      "TD",
+      "TS",
+      "STS",
+      "TY",
+      "ET"
+    ],
+    "forecast_hours": 24,
+    "smoke": false,
+    "training_steps": 1520,
+    "training_samples_available": 380,
+    "training_samples_selected": 380,
+    "validation_samples": 42,
+    "image_size": 640,
+    "geo": {
+      "lon_min": 109.0,
+      "lon_max": 179.0,
+      "lat_min": -15.0,
+      "lat_max": 55.0
+    },
+    "white_threshold": 255,
+    "normalization": null,
+    "current_frame_index": 0,
+    "history_hours": 12,
+    "input_channel_semantics": "7 IR history + 8 pseudo-color RGB MW products",
+    "output_semantics": "current TD centers; per-current-target T+24h position and JMA grade/state",
+    "future_image_synthesis": false,
+    "device": "mps",
+    "torch_version": "2.8.0",
+    "parameter_count": 1494364,
+    "training_future_grade_counts_selected": {
+      "TD": 161,
+      "TS": 221,
+      "STS": 20,
+      "TY": 0,
+      "ET": 0
+    },
+    "unsupported_future_grades": [
+      "TY",
+      "ET"
+    ],
+    "training_unique_samples_seen": 380,
+    "training_future_grade_counts_seen": {
+      "TD": 161,
+      "TS": 221,
+      "STS": 20,
+      "TY": 0,
+      "ET": 0
+    },
+    "epochs_completed": 8,
+    "has_validation": true
+  },
+  "objects": [
+    {
+      "current_xy_norm": [
+        0.19511854080483318,
+        0.6030518915504217
+      ],
+      "future_xy_norm": [
+        0.15530235869809986,
+        0.5810634773224592
+      ],
+      "current_lonlat": [
+        122.65829785633832,
+        12.78636759147048
+      ],
+      "future_lonlat": [
+        119.87116510886699,
+        14.325556587427855
+      ],
+      "current_td_score": 0.29559528827667236,
+      "future_grade": "TS",
+      "future_grade_index": 1,
+      "future_grade_probabilities": {
+        "TD": 0.08426456153392792,
+        "TS": 0.9134122133255005,
+        "STS": 0.0023230062797665596,
+        "TY": 2.6661120955395745e-07,
+        "ET": 4.1468787514986616e-08
+      },
+      "future_outside_view": false,
+      "future_grade_supported_by_training": true
+    },
+    {
+      "current_xy_norm": [
+        0.20736364247277378,
+        0.615033127553761
+      ],
+      "future_xy_norm": [
+        0.16754746036604046,
+        0.5930447133257986
+      ],
+      "current_lonlat": [
+        123.51545497309417,
+        11.94768107123673
+      ],
+      "future_lonlat": [
+        120.72832222562283,
+        13.486870067194104
+      ],
+      "current_td_score": 0.23763993382453918,
+      "future_grade": "TS",
+      "future_grade_index": 1,
+      "future_grade_probabilities": {
+        "TD": 0.180034801363945,
+        "TS": 0.8049209713935852,
+        "STS": 0.015043110586702824,
+        "TY": 8.686808996571926e-07,
+        "ET": 2.640662728481402e-07
+      },
+      "future_outside_view": false,
+      "future_grade_supported_by_training": true
+    }
+  ]
+}

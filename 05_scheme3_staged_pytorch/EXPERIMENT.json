@@ -1,0 +1,20 @@
+{
+  "scheme": 3,
+  "label": "检测优先三阶段训练",
+  "architecture": "early",
+  "seed": 1010,
+  "input_channels": 31,
+  "training_scenes": 380,
+  "validation_scenes": 42,
+  "planned_optimizer_updates": 1900,
+  "comparison_threshold": 0.12,
+  "source_checkpoint": "checkpoints/start_round2_seed1010.pt",
+  "source_checkpoint_sha256": "908b3ccdb9ffd57e036d3492acf9ec3bda01bac506b1a9d72fa36394583dcc06",
+  "original_projects_modified": false,
+  "new_nms_enabled": false,
+  "original_output_head_initialization_changed": false,
+  "bn_running_statistics": "frozen",
+  "optimizer_state": "reset at phase starts",
+  "parameter_count_width32": 1523276,
+  "additional_middle_lateral_parameters": 0
+}
